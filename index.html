@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>miras ✦</title>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;overflow-x:hidden;font-family:Quicksand,sans-serif;color:#24518f;background:#dff3ff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:60px 14px}
+#bg{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.wash{position:fixed;inset:0;z-index:-1;background:linear-gradient(160deg,#ffffffb0,#bfe6ff80,#ffffffc0)}
+#enter{position:fixed;inset:0;z-index:30;border:0;cursor:pointer;background:#eaf8ffee;font:clamp(36px,9vw,80px) 'Bagel Fat One',sans-serif;color:#6cc4ff;animation:beat .8s infinite alternate}
+.tape{position:fixed;left:-5%;width:110%;overflow:hidden;white-space:nowrap;background:#fff;color:#5ab8f5;font-weight:700;padding:7px 0;box-shadow:0 0 20px #8ed3ff;z-index:5}
+.top{top:12px;transform:rotate(-2deg)}.bottom{bottom:12px;transform:rotate(2deg)}
+.tape span{display:inline-block;animation:scroll 18s linear infinite}
+.card{width:min(460px,100%);text-align:center;padding:30px 22px;border-radius:36px;background:#ffffffa8;border:3px solid #fff;backdrop-filter:blur(12px);box-shadow:0 0 50px #7fcbffaa;animation:float 5s ease-in-out infinite}
+.pfp{width:170px;height:170px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 0 0 5px #9bdcff,0 0 40px #6cc4ff;animation:beat .8s infinite alternate}
+h1{font:clamp(64px,18vw,92px) 'Bagel Fat One',sans-serif;margin-top:8px}
+h1 b{display:inline-block;font-weight:400;color:#fff;-webkit-text-stroke:7px #62bdfc;paint-order:stroke fill;text-shadow:0 6px 0 #b5e4ff;animation:bounce 1.2s ease-in-out infinite}
+.tag{font-weight:700;letter-spacing:2px}
+.desc{margin:10px 0 16px;line-height:1.6}
+.eq{display:flex;gap:5px;height:34px;align-items:flex-end;justify-content:center;margin-bottom:16px}
+.eq i{width:7px;height:6px;border-radius:5px;background:linear-gradient(#fff,#62bdfc)}
+.on .eq i{animation:eq .5s ease-in-out infinite alternate}
+.links{display:grid;gap:10px}
+.links a,.links button{display:block;padding:13px;border-radius:30px;border:2px solid #fff;background:linear-gradient(90deg,#fff,#c9ecff,#fff);background-size:200%;color:#24518f;font:700 16px Quicksand,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 4px 14px #8ed3ff88;animation:shine 3s linear infinite;transition:transform .2s}
+.links a:hover,.links button:hover{transform:scale(1.06) rotate(-1deg)}
+#mute{margin-top:14px;background:none;border:0;color:#24518f;font:700 14px Quicksand,sans-serif;cursor:pointer}
+.fx{position:fixed;pointer-events:none;z-index:4;color:#fff;text-shadow:0 0 10px #48b4ff}
+.rise{bottom:-40px;animation:rise linear infinite}
+.pop{animation:pop .7s forwards}
+@keyframes beat{to{transform:scale(1.04)}}
+@keyframes float{50%{translate:0 -10px}}
+@keyframes bounce{50%{transform:translateY(-12px) rotate(5deg)}}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@keyframes shine{to{background-position:200% 0}}
+@keyframes eq{to{height:34px}}
+@keyframes rise{to{transform:translateY(-115vh) rotate(360deg)}}
+@keyframes pop{to{transform:translateY(24px) scale(0);opacity:0}}
+.card{border:0;border-radius:18px;box-shadow:0 10px 40px #5a9fd455}
+.pfp{border:0;box-shadow:0 0 30px #8ed3ff}
+.links a,.links button{border:0;border-radius:10px;box-shadow:none;animation:none}
+.links a:hover,.links button:hover{transform:scale(1.03)}
+h1 b{-webkit-text-stroke:4px #3d8fd6;text-shadow:none}
+h1 b{animation:none;-webkit-text-stroke:0;color:transparent;background:linear-gradient(180deg,#fff 12%,#a9d8ff 34%,#2f6398 50%,#e9f7ff 56%,#7fb2df 76%,#fff 90%,#5d8fbd);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 2px 0 #2b567f) drop-shadow(0 0 10px #fff)}
+</style>
+</head>
+<body>
+<video id="bg" src="assets/background.mp4" autoplay loop muted playsinline></video>
+<div class="wash"></div>
+<button id="enter">click me ✦</button>
+
+<main class="card">
+  <img class="pfp" src="assets/profile.gif" alt="miras">
+  <h1 aria-label="miras"><b>m</b><b>i</b><b>r</b><b>a</b><b>s</b></h1>
+  <p class="tag">prod. miras</p>
+  <p class="desc">peep traktrain</p>
+  <div class="eq"></div>
+  <nav class="links">
+    <a href="https://traktrain.com/miras" target="_blank" rel="noopener">♫ beats on traktrain</a>
+    <a href="https://www.tiktok.com/@prod.miras" target="_blank" rel="noopener">✦ tiktok</a>
+    <a href="https://www.instagram.com/m1r.s9/" target="_blank" rel="noopener">✦ instagram</a>
+    <button id="discord">discord: m1r.s (tap to copy)</button>
+    <a href="mailto:mirasmusicemailshit@gmail.com">✉ email me</a>
+  </nav>
+  <button id="mute">♪ sound on</button>
+</main>
+
+<audio id="song" src="assets/background_music.mp3" loop></audio>
+
+<script>
+const $ = q => document.querySelector(q);
+const pick = () => ['✦','✧','·'][Math.floor(Math.random() * 5)];
+document.querySelectorAll('h1 b').forEach((b, i) => b.style.animationDelay = i * .12 + 's');
+for (let i = 0; i < 17; i++) {
+  const bar = document.createElement('i');
+  bar.style.animationDelay = -Math.random() + 's';
+  $('.eq').appendChild(bar);
+}
+function sparkle(cls, x, y) {
+  const s = document.createElement('span');
+  s.className = 'fx ' + cls;
+  s.textContent = pick();
+  s.style.left = x;
+  if (y) s.style.top = y;
+  s.style.fontSize = 12 + Math.random() * 22 + 'px';
+  document.body.appendChild(s);
+  return s;
+}
+for (let i = 0; i < 30; i++) {
+  const s = sparkle('rise', Math.random() * 100 + 'vw');
+  s.style.animationDuration = 7 + Math.random() * 9 + 's';
+  s.style.animationDelay = -Math.random() * 16 + 's';
+}
+let last = 0;
+addEventListener('pointermove', e => {
+  if (Date.now() - last < 60) return;
+  last = Date.now();
+  const s = sparkle('pop', e.clientX + 'px', e.clientY + 'px');
+  setTimeout(() => s.remove(), 700);
+});
+$('#enter').onclick = () => {
+  $('#enter').remove();
+  $('#bg').play().catch(() => {});
+  $('#song').volume = .4;
+  $('#song').play().then(() => document.body.classList.add('on')).catch(() => {});
+};
+$('#mute').onclick = () => {
+  const song = $('#song');
+  if (song.paused) song.play().catch(() => {});
+  else song.pause();
+  const playing = !song.paused;
+  document.body.classList.toggle('on', playing);
+  $('#mute').textContent = playing ? '♪ sound on' : '♪ sound off';
+};
+$('#discord').onclick = e => {
+  navigator.clipboard.writeText('m1r.s').then(() => e.target.textContent = 'copied ✦');
+};
+</script>
+</body>
+</html>
